@@ -2,6 +2,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { act, render, screen, waitFor, within } from '@testing-library/react';
 import {
   CERTIFICATIONS_SOURCE_NOTES,
+  CREDLY_BADGE_COUNT,
   IN_PROGRESS_CERTIFICATION,
 } from '../../content/certifications';
 import { CREDLY_BADGES_PATH } from '../../hooks/useCredlyBadges';
@@ -56,7 +57,9 @@ describe('CertificationsSection', () => {
     vi.stubGlobal('fetch', () => new Promise(() => {}));
     renderSection();
 
-    expect(document.querySelectorAll('article[aria-hidden="true"]')).toHaveLength(3);
+    expect(document.querySelectorAll('article[aria-hidden="true"]')).toHaveLength(
+      CREDLY_BADGE_COUNT,
+    );
     expect(screen.getAllByRole('article')).toHaveLength(1);
   });
 
@@ -138,7 +141,9 @@ describe('CertificationsSection', () => {
     renderSection();
 
     expect(fetchBadges).not.toHaveBeenCalled();
-    expect(document.querySelectorAll('article[aria-hidden="true"]')).toHaveLength(3);
+    expect(document.querySelectorAll('article[aria-hidden="true"]')).toHaveLength(
+      CREDLY_BADGE_COUNT,
+    );
 
     reveal();
     await waitFor(() => expect(fetchBadges).toHaveBeenCalledTimes(1));
@@ -151,7 +156,7 @@ describe('CertificationsSection', () => {
     renderSection();
 
     const placeholders = () => document.querySelectorAll('article[aria-hidden="true"]');
-    expect(placeholders()).toHaveLength(3);
+    expect(placeholders()).toHaveLength(CREDLY_BADGE_COUNT);
     placeholders().forEach((placeholder) => expect(placeholder).not.toHaveClass('shimmer'));
 
     reveal();
