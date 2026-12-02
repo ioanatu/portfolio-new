@@ -33,14 +33,14 @@ export const STUDIES: readonly Study[] = [
   },
   {
     institution: 'Technische Universität Berlin',
-    years: '2018 – 2020',
+    years: '2017 – 2020',
     title: 'Computer Science',
     logo: tuBerlinLogo,
   },
   {
     institution: 'National University of Arts, Bucharest',
     years: '2007 – 2010',
-    title: 'BA, Interior Design',
+    title: 'Interior Design',
     logo: nuaLogo,
   },
 ];

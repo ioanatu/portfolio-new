@@ -56,10 +56,10 @@ export const SKILL_GROUPS: readonly SkillGroup[] = [
     skills: ['AWS', 'Lambda', 'S3', 'CloudFront', 'GitLab', 'GitHub Actions', 'Node.js', 'Nest.js'],
   },
   {
-    label: 'Data',
+    label: 'Data & APIs',
     title: 'GraphQL & APIs',
     description: '',
-    skills: ['GraphQL', 'REST API', 'RxJS', 'Postman'],
+    skills: ['GraphQL', 'REST API', 'RxJS', 'Webhooks', 'Postman'],
   },
   {
     label: 'Quality',
