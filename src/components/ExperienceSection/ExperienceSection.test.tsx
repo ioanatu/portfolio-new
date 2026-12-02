@@ -20,7 +20,7 @@ describe('ExperienceSection', () => {
   });
 
   it('expands a job when its summary is clicked', async () => {
-    const futurice = screen.getByRole('heading', { name: 'Futurice' });
+    const futurice = screen.getByRole('heading', { name: 'Futurice Oy — Berlin & Helsinky' });
     const job = futurice.closest('details');
     expect(job).not.toHaveAttribute('open');
 

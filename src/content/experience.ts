@@ -103,11 +103,11 @@ export const JOBS: readonly Job[] = [
   },
   {
     field: 'engineering',
-    company: 'Futurice Oy — Berlin & Helsinky',
+    company: 'Futurice',
     role: 'Software Engineer Consultant',
     dates: 'Aug 2021 -  Nov 2022',
     detail: {
-      heading: 'Futurice',
+      heading: 'Futurice Oy — Berlin & Helsinky',
       logo: futuriceLogo,
       website: { href: 'https://www.futurice.com/de', label: 'futurice.com' },
       intro:
@@ -139,11 +139,11 @@ export const JOBS: readonly Job[] = [
   },
   {
     field: 'engineering',
-    company: 'Aaron.ai — Berlin',
+    company: 'Aaron.ai',
     role: 'Junior Fullstack JavaScript Developer',
     dates: 'Jan 2021 - Jul 2021',
     detail: {
-      heading: 'Aaron.ai',
+      heading: 'Aaron.ai — Berlin',
       logo: aaronLogo,
       website: { href: 'https://www.aaron.ai/', label: 'aaron.ai' },
       intro:
