@@ -7,9 +7,12 @@ describe('ExperienceSection', () => {
   beforeEach(() => render(<ExperienceSection />));
 
   it('lists every job with its role and dates', () => {
-    expect(screen.getAllByRole('heading', { level: 3 })).toHaveLength(JOBS.length);
-    expect(screen.getByText(JOBS[0]?.role ?? '')).toBeInTheDocument();
-    expect(screen.getByText('Nov 2022 – Aug 2021')).toBeInTheDocument();
+    const summaries = Array.from(document.querySelectorAll('details > summary'));
+    expect(summaries).toHaveLength(JOBS.length);
+    JOBS.forEach((job, index) => {
+      expect(summaries[index]?.textContent).toContain(job.role);
+      expect(summaries[index]?.textContent).toContain(job.dates);
+    });
   });
 
   it('starts with every job collapsed', () => {
